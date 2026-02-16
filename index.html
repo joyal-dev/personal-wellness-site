@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Wellness Collective | Your Journey to Balance</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Services Modal -->
+    <div id="servicesModal" class="modal">
+      <div class="modal-content glass">
+        <span class="close-modal">&times;</span>
+        <div class="modal-body">
+          <div class="modal-section">
+            <h3>1. Physical Wellness Services</h3>
+            <p>These services focus on the health and movement of the physical body.</p>
+            <ul>
+              <li><strong>Fitness Programs:</strong> Group classes like Yoga, Pilates, HIIT, or Zumba.</li>
+              <li><strong>Body Treatments:</strong> Deep Tissue, Swedish, Hot Stone, Acupuncture, and Chiropractic.</li>
+              <li><strong>Preventive Care:</strong> On-site health screenings, flu shots, and ergonomic assessments.</li>
+              <li><strong>Specialized Recovery:</strong> Cryotherapy, Infrared saunas, and Cold plunges.</li>
+            </ul>
+          </div>
+          <div class="modal-section">
+            <h3>2. Nutritional Wellness Services</h3>
+            <p>Fuel your body effectively through education and personalized plans.</p>
+            <ul>
+              <li><strong>Coaching:</strong> One-on-one Nutrition Coaching or Dietitian guidance.</li>
+              <li><strong>Workshops:</strong> Meal prepping, digestive health, or brain-boosting foods.</li>
+              <li><strong>Targeted Programs:</strong> Weight management, sports performance, or hormone-balancing diets.</li>
+            </ul>
+          </div>
+          <div class="modal-section">
+            <h3>3. Mental & Emotional Wellness Services</h3>
+            <p>Aiming to reduce stress and improve psychological resilience.</p>
+            <ul>
+              <li><strong>Mindfulness:</strong> Guided meditation, Breathwork, and Sound healing.</li>
+              <li><strong>Therapy & Coaching:</strong> Life coaching, Psychotherapy, Hypnotherapy, and Stress workshops.</li>
+              <li><strong>Expressive Arts:</strong> Art therapy, Music therapy, and Dance/Movement therapy.</li>
+            </ul>
+          </div>
+          <div class="modal-section">
+            <h3>4. Holistic & Alternative Therapies</h3>
+            <p>Integrating ancient systems of medicine into modern life.</p>
+            <ul>
+              <li><strong>Ayurveda:</strong> Shirodhara, Abhyanga, and traditional consultations.</li>
+              <li><strong>Energy Healing:</strong> Reiki, Pranic healing, and Chakra balancing.</li>
+              <li><strong>Natural Medicine:</strong> Naturopathy, Homeopathy, and Herbal medicine.</li>
+            </ul>
+          </div>
+          <div class="modal-section">
+            <h3>5. Social & Lifestyle Wellness</h3>
+            <p>Promoting balance in daily life and community connection.</p>
+            <ul>
+              <li><strong>Work-Life Balance:</strong> Flexible scheduling policies and Employee Assistance Programs.</li>
+              <li><strong>Community Events:</strong> Team-building retreats and community garden initiatives.</li>
+              <li><strong>Financial Wellness:</strong> Workshops on budgeting and retirement planning.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+      <div class="modal-content glass" style="max-width: 600px;">
+        <span class="close-booking close-modal">&times;</span>
+        <div class="booking-form-header" style="text-align: center; margin-bottom: 30px;">
+          <h2 style="color: var(--primary);">Book Your Session</h2>
+          <p style="color: var(--text-light);">Start your journey to vibrant balance today.</p>
+        </div>
+        <form id="bookingForm" class="booking-form">
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: 600;">Full Name</label>
+            <input type="text" id="bookingName" placeholder="Your Name" required style="width: 100%; padding: 12px 15px; border-radius: 10px; border: 1px solid #ddd; outline: none;">
+          </div>
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: 600;">Phone Number</label>
+            <input type="tel" id="bookingPhone" placeholder="Your Phone Number" required style="width: 100%; padding: 12px 15px; border-radius: 10px; border: 1px solid #ddd; outline: none;">
+          </div>
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: 600;">Subject</label>
+            <select id="bookingSubject" required style="width: 100%; padding: 12px 15px; border-radius: 10px; border: 1px solid #ddd; outline: none; background: white;">
+              <option value="" disabled selected>Select a Service</option>
+              <option value="Health Coaching">Holistic Health Coaching</option>
+              <option value="Mental Resilience">Mental Resilience</option>
+              <option value="Alternative Therapies">Alternative Therapies</option>
+              <option value="Nutritional Therapy">Nutritional Therapy</option>
+              <option value="Sleep Hygiene">Sleep Hygiene</option>
+            </select>
+          </div>
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: 600;">Description</label>
+            <textarea id="bookingDesc" placeholder="Tell us a bit about your goals..." style="width: 100%; padding: 12px 15px; border-radius: 10px; border: 1px solid #ddd; outline: none; min-height: 100px; resize: vertical;"></textarea>
+          </div>
+          <div class="form-group" style="margin-bottom: 30px;">
+            <label style="display: block; margin-bottom: 8px; font-weight: 600;">Available Booking Time</label>
+            <div class="time-slots" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+              <button type="button" class="time-slot-btn" data-time="09:00 AM">09:00 AM</button>
+              <button type="button" class="time-slot-btn" data-time="11:30 AM">11:30 AM</button>
+              <button type="button" class="time-slot-btn" data-time="02:00 PM">02:00 PM</button>
+              <button type="button" class="time-slot-btn" data-time="04:30 PM">04:30 PM</button>
+              <button type="button" class="time-slot-btn" data-time="07:00 PM">07:00 PM</button>
+            </div>
+            <input type="hidden" id="selectedTime" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">Book Session Now</button>
+        </form>
+      </div>
+    </div>
+
+
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="logo">Wellness Collective</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#tools">Tools</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary">Book Now</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="hero-content">
+        <h1>Nurture Your Mind,<br>Restore Your Soul.</h1>
+        <p>Holistic coaching and resources designed to help you find your rhythm and live a life of vibrant balance.</p>
+        <div class="hero-btns">
+          <button id="exploreServicesBtn" class="btn btn-primary">Explore Services</button>
+          <a href="#about" class="btn btn-outline" style="margin-left: 15px;">My Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&q=80&w=800" alt="About Me">
+      </div>
+      <div class="about-text">
+        <span class="accent-text">My Story: The Silence Between Breath</span>
+        <h2>Finding the light when the world went dark.</h2>
+        <p>Ten years ago, I had everything the world said I should want—a high-rise office, a relentless schedule, and a soul that was slowly flickering out. I was "successful," yet I was hollow. My body finally spoke when my mind wouldn't: a complete physical collapse that forced me into a radical stillness.</p>
+        <p>In that silence, I realized that wellness isn't a destination; it's the rhythm we choose every morning. I traded the boardroom for the forest, the stress for the breath. Today, I don't just coach; I walk beside you. My journey from burnout to brilliance is the foundation of everything we do here. Your transformation is possible, because I lived it.</p>
+        <div class="about-stats" style="display: flex; gap: 30px; margin-top: 20px;">
+          <div><strong style="color:var(--secondary); font-size: 1.5rem;">500+</strong><br><small>Lives Transformed</small></div>
+          <div><strong style="color:var(--secondary); font-size: 1.5rem;">12</strong><br><small>Global Certifications</small></div>
+          <div><strong style="color:var(--secondary); font-size: 1.5rem;">2026</strong><br><small>Tech Integrated</small></div>
+        </div>
+        <div class="about-extra-info" style="margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+          <div class="info-item" style="margin-bottom: 20px;">
+            <h4 style="color: var(--primary); font-size: 1.1rem; margin-bottom: 8px;">The Collective Blueprint</h4>
+            <p style="font-size: 0.9rem; color: var(--text-light);">Founded in 2021 on the rugged coast of Northern California, our methodology merges ancient Stoic resilience with 2026 biometric data. We have grown into a remote-first sanctuary supported by 15 multidisciplinary specialists in neuro-linguistic programming and restorative nutrition.</p>
+          </div>
+          <div class="info-item">
+            <h4 style="color: var(--primary); font-size: 1.1rem; margin-bottom: 8px;">Recognition & Ethics</h4>
+            <p style="font-size: 0.9rem; color: var(--text-light);">Winner of the <em>Global Holistic Innovation Award (2025)</em> and recognized as a Leader in Carbon-Neutral Wellness. We donate 5% of all coaching proceeds to the reforestation of old-growth sanctuaries.</p>
+          </div>
+        </div>
+        <div class="about-values" style="margin-top: 25px;">
+          <h4 style="margin-bottom: 10px; font-size: 1.1rem; color: var(--primary);">Core Principles</h4>
+          <ul style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 0.9rem; color: var(--text-light);">
+            <li>✓ Radical Compassion</li>
+            <li>✓ Science-Backed Rituals</li>
+            <li>✓ Nature-First Recovery</li>
+            <li>✓ Data-Driven Grace</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="section-header reveal">
+        <span class="accent-text">What I Offer</span>
+        <h2>Your Path to Vibrant Balance</h2>
+      </div>
+      <div class="services-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+        <div class="service-card glass reveal">
+          <div class="service-icon">✦</div>
+          <h3>Holistic Health Coaching</h3>
+          <p>Personalized paths for nutrition and movement.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">✺</div>
+          <h3>Mental Resilience</h3>
+          <p>Stress management and mindfulness workshops.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">༄</div>
+          <h3>Alternative Therapies</h3>
+          <p>Energy healing and ancient Ayurvedic practices.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">🥗</div>
+          <h3>Nutritional Therapy</h3>
+          <p>Personalized meal plans for metabolic health.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">💤</div>
+          <h3>Sleep Hygiene</h3>
+          <p>Optimize your recovery through circadian alignment.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">🏢</div>
+          <h3>Workplace Wellness</h3>
+          <p>Ergonomic assessments and team-building retreats.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">❄️</div>
+          <h3>Cryotherapy</h3>
+          <p>Advanced muscle recovery and inflammation reduction.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">🧘</div>
+          <h3>Yoga & Pilates</h3>
+          <p>Strength and flexibility for a resilient body.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">🎧</div>
+          <h3>Sound Healing</h3>
+          <p>Vibrational therapy for deep nervous system rest.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">🛤️</div>
+          <h3>Life Transitions</h3>
+          <p>Coaching for major career or lifestyle shifts.</p>
+          <button class="btn btn-primary explore-trigger" style="margin-top: 15px;">Learn More</button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Blog Section -->
+    <section id="blog">
+      <div class="section-header reveal">
+        <span class="accent-text">Expert Perspectives</span>
+        <h2>The Wellness Journal</h2>
+      </div>
+      <div class="blog-grid" id="blogGrid">
+        <!-- Blog posts will be interactive -->
+      </div>
+    </section>
+
+    <!-- Resource Library -->
+    <section id="resources" class="reveal">
+      <div class="container">
+        <span class="accent-text">Immediate Value</span>
+        <h2>Toolkit for Change</h2>
+        <p>Downloadable guides to start your journey today.</p>
+        <div class="resource-list">
+          <a href="#" class="resource-item"><span>📄</span> 2026 Wellness Blueprint</a>
+          <a href="#" class="resource-item"><span>🎧</span> Binaural Beat Meditation</a>
+          <a href="#" class="resource-item"><span>📝</span> Vagus Nerve Reset Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="reveal">
+      <div class="section-header">
+        <span class="accent-text">The Ripple Effect</span>
+        <h2>2500+ Community Stories</h2>
+      </div>
+      <div class="testimonial-container glass" id="testimonialSlider">
+        <!-- JS will populate 25 testimonials here -->
+      </div>
+    </section>
+
+    <!-- Tools Section (2026 Tech & Core Essentials) -->
+    <section id="tools">
+      <div class="section-header reveal">
+        <span class="accent-text">The Wellness Stack</span>
+        <h2>2026 Tools & Core Essentials</h2>
+      </div>
+      <div class="tools-grid">
+        <div class="tool-card glass reveal">
+          <h3>ABC Glofox</h3>
+          <p>Automated booking and management for modern wellness centers.</p>
+          <span class="tool-tag">Management</span>
+        </div>
+        <div class="tool-card glass reveal">
+          <h3>CloudFit AI</h3>
+          <p>AI coaching that adapts your health plan in real-time.</p>
+          <span class="tool-tag">AI Coaching</span>
+        </div>
+        <div class="tool-card glass reveal">
+          <h3>Oura / WHOOP</h3>
+          <p>Precise biometric monitoring for peak recovery.</p>
+          <span class="tool-tag">Wearables</span>
+        </div>
+        <div class="tool-card glass reveal">
+          <h3>Sensate</h3>
+          <p>Infrasonic vibrations to calm the vagus nerve instantly.</p>
+          <span class="tool-tag">Recovery</span>
+        </div>
+        <div class="tool-card glass reveal">
+          <h3>Chronotype Pro</h3>
+          <p>Circadian rhythm tracking to optimize your daily energy.</p>
+          <span class="tool-tag">Sleep</span>
+        </div>
+        <!-- 5 Usual/Core Tools -->
+        <div class="tool-card glass reveal">
+          <h3>Binaural Beats</h3>
+          <p>Frequency-based audio to induce deep meditative states.</p>
+          <span class="tool-tag">Meditation</span>
+        </div>
+        <div class="tool-card glass reveal">
+          <h3>MyFitnessPal</h3>
+          <p>Essential tracking for macronutrients and daily hydration.</p>
+          <span class="tool-tag">Nutrition</span>
+        </div>
+        <div class="tool-card glass reveal">
+          <h3>Calm for Business</h3>
+          <p>Standard-setting mindfulness and sleep support apps.</p>
+          <span class="tool-tag">Mindset</span>
+        </div>
+        <div class="tool-card glass reveal">
+          <h3>Strava</h3>
+          <p>Community-driven activity tracking for consistent movement.</p>
+          <span class="tool-tag">Fitness</span>
+        </div>
+        <div class="tool-card glass reveal">
+          <h3>Habitica</h3>
+          <p>Gamified task management to cement your daily rituals.</p>
+          <span class="tool-tag">Habits</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Interactive Tools (Daily Practice) -->
+    <section id="practice">
+      <div class="section-header reveal">
+        <span class="accent-text">Interactive Rituals</span>
+        <h2>Your Daily Practice</h2>
+      </div>
+      <div class="tools-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px;">
+        <div class="tool-box glass reveal" style="padding: 40px; text-align: center;">
+          <h3>Meditation Timer</h3>
+          <p>Find your center with a quiet moment of reflection.</p>
+          <div class="timer-display" id="timer" style="font-size: 3.5rem; font-weight: 700; margin: 20px 0; font-family: monospace;">05:00</div>
+          <div class="timer-controls" style="display: flex; justify-content: center; gap: 15px;">
+            <button class="btn btn-primary" id="startTimer">Start</button>
+            <button class="btn btn-outline" id="resetTimer">Reset</button>
+          </div>
+        </div>
+
+        <div class="tool-box glass reveal" style="padding: 40px;">
+          <h3>Wellness Habit Tracker</h3>
+          <p>Small steps lead to big transformations.</p>
+          <div class="habit-tracker">
+            <div class="habit-input-group" style="display: flex; gap: 10px; margin-bottom: 20px;">
+              <input type="text" id="habitInput" placeholder="New habit (e.g., Drink 2L water)" style="flex:1; padding:10px 15px; border-radius: 20px; border: 1px solid #ddd;">
+              <button class="btn btn-primary btn-small" id="addHabit">+</button>
+            </div>
+            <ul class="habit-list" id="habitList" style="list-style: none;"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-logo">Wellness Collective</div>
+      <p>&copy; 2023 Wellness Collective. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">instagram</a>
+        <a href="#">facebook</a>
+        <a href="#">twitter</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
